@@ -186,7 +186,7 @@ const NodoApp = {
             }
             return await respuesta.json();
         } catch (error) {
-            return { ok: false, error: "No se pudo conectar con el servidor. Abre el sitio desde http://localhost/ con Apache y MySQL encendidos." };
+            return { ok: false, error: "No se pudo conectar con el servidor. Revisa tu conexión a Internet y recarga la página" };
         }
     },
 
